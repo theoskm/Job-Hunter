@@ -1,8 +1,8 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-03 10:10 UTC_
+_Last updated: 2026-12-04 16:56 UTC_
 
-**701 tracked** · 20 scoring 80+ · 135 scoring 70+ · 0 applied · 0 interview(s)
+**717 tracked** · 20 scoring 80+ · 142 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
 
@@ -209,12 +209,12 @@ _Last updated: 2026-12-03 10:10 UTC_
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/sales-administrator/57533593)
 
-### 77/100 🟡 Buyer Administrator — Cygnet
-- **Location:** ME194AE
-- **Salary:** £30,000
+### 77/100 🟡 Customer Complaint Handler — Pennon Group 
+- **Location:** Redhill
+- **Salary:** £32,000–£33,440
 - **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (13/15), pay in your target range (15/15), good step towards project management (8/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/buyer-administrator/57620092)
+- [Open the advert](https://www.reed.co.uk/jobs/customer-complaint-handler/57648068)
 
 ---
 _Nothing here is applied for automatically — every application is yours to send._
