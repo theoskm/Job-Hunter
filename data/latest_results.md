@@ -1,6 +1,6 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-05 17:07 UTC_
+_Last updated: 2026-12-06 17:03 UTC_
 
 **722 tracked** · 20 scoring 80+ · 142 scoring 70+ · 0 applied · 0 interview(s)
 
