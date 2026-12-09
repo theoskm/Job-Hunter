@@ -1,10 +1,17 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-08 20:20 UTC_
+_Last updated: 2026-12-09 23:24 UTC_
 
-**750 tracked** · 20 scoring 80+ · 146 scoring 70+ · 0 applied · 0 interview(s)
+**767 tracked** · 22 scoring 80+ · 151 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
+
+### 86/100 🟢 Freight Administrator — Right Now Group
+- **Location:** TW63SF
+- **Salary:** £30,000–£31,000
+- **Why:** ✅ entry-level friendly (26/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (8/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/freight-administrator/57666985)
 
 ### 86/100 🟢 Customer Service Operations Administrator — Copperfield Recruitment Ltd
 - **Location:** GU512RT
@@ -81,7 +88,14 @@ _Last updated: 2026-12-08 20:20 UTC_
 - **Salary:** £30,000
 - **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15), good step towards project management (10/10), training or progression mentioned (5/5) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/operations-coordinator-aviation/57658112)
+- [Open the advert](https://www.reed.co.uk/jobs/operations-coordinator-aviation/57658113)
+
+### 81/100 🟢 Freight Operations Agent — Right Now Group
+- **Location:** TW63SF
+- **Salary:** £30,000–£31,000
+- **Why:** ✅ entry-level friendly (26/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), training or progression mentioned (4/5) · ⚠️ not much of a step towards PM (3/10), further from your top areas (1/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/freight-operations-agent/57667307)
 
 ### 81/100 🟢 Customer Service Coordinator — Australasian Recruitment Company
 - **Location:** London
@@ -201,20 +215,6 @@ _Last updated: 2026-12-08 20:20 UTC_
 - **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57591612)
-
-### 78/100 🟡 Operations Coordinator — Pertemps Enfield
-- **Location:** Hendon
-- **Salary:** £30,000–£32,000
-- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (10/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/operations-coordinator/57545899)
-
-### 78/100 🟡 Sales Administrator — CTR Select
-- **Location:** RG412QH
-- **Salary:** £30,000–£32,500
-- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/sales-administrator/57533593)
 
 ---
 _Nothing here is applied for automatically — every application is yours to send._
