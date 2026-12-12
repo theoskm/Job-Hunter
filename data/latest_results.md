@@ -1,8 +1,8 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-09 23:24 UTC_
+_Last updated: 2026-12-12 23:59 UTC_
 
-**767 tracked** · 22 scoring 80+ · 151 scoring 70+ · 0 applied · 0 interview(s)
+**789 tracked** · 22 scoring 80+ · 154 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
 
@@ -88,7 +88,7 @@ _Last updated: 2026-12-09 23:24 UTC_
 - **Salary:** £30,000
 - **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15), good step towards project management (10/10), training or progression mentioned (5/5) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/operations-coordinator-aviation/57658113)
+- [Open the advert](https://www.reed.co.uk/jobs/operations-coordinator-aviation/57658112)
 
 ### 81/100 🟢 Freight Operations Agent — Right Now Group
 - **Location:** TW63SF
