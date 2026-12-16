@@ -1,10 +1,17 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-13 23:44 UTC_
+_Last updated: 2026-12-16 18:53 UTC_
 
-**791 tracked** · 22 scoring 80+ · 154 scoring 70+ · 0 applied · 0 interview(s)
+**817 tracked** · 23 scoring 80+ · 162 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
+
+### 88/100 🟢 Junior Fine Art Freight Operations Coordinator — Red Recruit Ltd
+- **Location:** UB70LB
+- **Salary:** £28,000–£35,000
+- **Why:** ✅ entry-level friendly (30/30), suits skills from your current work (18/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (8/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/junior-fine-art-freight-operations-coordinator/57691650)
 
 ### 86/100 🟢 Freight Administrator — Right Now Group
 - **Location:** TW63SF
@@ -47,6 +54,13 @@ _Last updated: 2026-12-13 23:44 UTC_
 - **Why:** ✅ entry-level friendly (26/30), suits skills from your current work (20/20), mentions skills you have (15/15), good step towards project management (10/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/operations-support-lead/57465069)
+
+### 83/100 🟢 Customer Service Coordinator — Australasian Recruitment Company
+- **Location:** London
+- **Salary:** £27,000–£35,000
+- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/customer-service-coordinator/57682052)
 
 ### 83/100 🟢 Administrator — Office Angels
 - **Location:** West Molesey
@@ -96,13 +110,6 @@ _Last updated: 2026-12-13 23:44 UTC_
 - **Why:** ✅ entry-level friendly (26/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), training or progression mentioned (4/5) · ⚠️ not much of a step towards PM (3/10), further from your top areas (1/5)
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/freight-operations-agent/57667307)
-
-### 81/100 🟢 Customer Service Coordinator — Australasian Recruitment Company
-- **Location:** London
-- **Salary:** £26,000–£29,000
-- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (13/15)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/customer-service-coordinator/57571259)
 
 ### 81/100 🟢 Administrator — GXO Logistics
 - **Location:** BR53DA
@@ -160,6 +167,13 @@ _Last updated: 2026-12-13 23:44 UTC_
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/administrator/57463050)
 
+### 79/100 🟡 Administrator — Reed
+- **Location:** KT34DQ
+- **Salary:** £26,000–£30,000
+- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15), good step towards project management (8/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/administrator/57677214)
+
 ### 79/100 🟡 Sales Administrator — Reed
 - **Location:** UB111EZ
 - **Salary:** £25,000–£30,000
@@ -201,20 +215,6 @@ _Last updated: 2026-12-13 23:44 UTC_
 - **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (13/15), pay in your target range (15/15), good step towards project management (8/10)
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/people-services-coordinator/57618651)
-
-### 78/100 🟡 Operations Coordinator — Huntress
-- **Location:** Bracknell
-- **Salary:** £30,000–£33,000
-- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/operations-coordinator/57610557)
-
-### 78/100 🟡 Customer Service Administrator — Reed
-- **Location:** RH11LQ
-- **Salary:** £30,000–£32,000
-- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57591612)
 
 ---
 _Nothing here is applied for automatically — every application is yours to send._
