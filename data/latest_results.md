@@ -1,8 +1,8 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-16 18:53 UTC_
+_Last updated: 2026-12-17 15:02 UTC_
 
-**817 tracked** · 23 scoring 80+ · 162 scoring 70+ · 0 applied · 0 interview(s)
+**822 tracked** · 23 scoring 80+ · 164 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
 
@@ -104,6 +104,13 @@ _Last updated: 2026-12-16 18:53 UTC_
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/operations-coordinator-aviation/57658112)
 
+### 81/100 🟢 Customer Service Administrator — Randstad Construction & Property
+- **Location:** South Croydon
+- **Salary:** £27,000–£27,334
+- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (11/15), good step towards project management (8/10), good location (5/5), training or progression mentioned (4/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57691609)
+
 ### 81/100 🟢 Freight Operations Agent — Right Now Group
 - **Location:** TW63SF
 - **Salary:** £30,000–£31,000
@@ -117,13 +124,6 @@ _Last updated: 2026-12-16 18:53 UTC_
 - **Why:** ✅ entry-level friendly (26/30), suits skills from your current work (20/20), mentions skills you have (12/15), good step towards project management (8/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/administrator/57565207)
-
-### 81/100 🟢 Customer Service Administrator — Randstad Construction & Property
-- **Location:** South Croydon
-- **Salary:** £27,000–£27,334
-- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (11/15), good step towards project management (8/10), good location (5/5), training or progression mentioned (4/5)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57507275)
 
 ### 81/100 🟢 Service Operations Administrator — SRS Recruitment Solutions
 - **Location:** Wimbledon
