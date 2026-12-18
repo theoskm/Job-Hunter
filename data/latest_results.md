@@ -1,8 +1,8 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-17 15:02 UTC_
+_Last updated: 2026-12-18 14:57 UTC_
 
-**822 tracked** · 23 scoring 80+ · 164 scoring 70+ · 0 applied · 0 interview(s)
+**833 tracked** · 25 scoring 80+ · 168 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
 
@@ -26,6 +26,13 @@ _Last updated: 2026-12-17 15:02 UTC_
 - **Why:** ✅ entry-level friendly (26/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (8/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/customer-service-operations-administrator/57531452)
+
+### 84/100 🟢 Customer Service Administrator — Reed
+- **Location:** RH109UY
+- **Salary:** £26,000–£28,000
+- **Why:** ✅ entry-level friendly (26/30), suits skills from your current work (20/20), mentions skills you have (13/15), pay in your target range (12/15), good step towards project management (8/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57697905)
 
 ### 84/100 🟢 Operations Coordinator — Right Now Group
 - **Location:** West Drayton
@@ -146,6 +153,13 @@ _Last updated: 2026-12-17 15:02 UTC_
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/administrator/57464758)
 
+### 80/100 🟢 Customer Service Representative — Adecco 
+- **Location:** Sutton
+- **Salary:** £26,000–£29,000
+- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (13/15), pay in your target range (13/15), good step towards project management (10/10), good location (5/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/customer-service-representative/57694481)
+
 ### 80/100 🟢 Travel Operations Coordinator 12 month contract — Betty Recruitment LTD
 - **Location:** West London
 - **Salary:** £32,000–£35,000
@@ -195,26 +209,12 @@ _Last updated: 2026-12-17 15:02 UTC_
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/customer-service-operations-administrator/57531351)
 
-### 78/100 🟡 Administrator — The Recruiters Room
-- **Location:** Winnersh
-- **Salary:** £26,000–£27,000
-- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
+### 78/100 🟡 Project Co-ordinator — Crown Worldwide Group
+- **Location:** N90BD
+- **Salary:** £30,000–£35,000
+- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (10/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/administrator/57658370)
-
-### 78/100 🟡 Operations Administrator — The Recruiters Room
-- **Location:** Winnersh
-- **Salary:** £26,000–£27,000
-- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/operations-administrator/57641383)
-
-### 78/100 🟡 People Services Coordinator — The Bread Factory
-- **Location:** London
-- **Salary:** £28,000–£50,000
-- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (13/15), pay in your target range (15/15), good step towards project management (8/10)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/people-services-coordinator/57618651)
+- [Open the advert](https://www.reed.co.uk/jobs/project-co-ordinator/57696159)
 
 ---
 _Nothing here is applied for automatically — every application is yours to send._
