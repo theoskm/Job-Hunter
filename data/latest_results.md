@@ -1,8 +1,8 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-19 14:04 UTC_
+_Last updated: 2026-12-20 14:25 UTC_
 
-**847 tracked** · 26 scoring 80+ · 170 scoring 70+ · 0 applied · 0 interview(s)
+**848 tracked** · 26 scoring 80+ · 170 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
 
@@ -32,7 +32,7 @@ _Last updated: 2026-12-19 14:04 UTC_
 - **Salary:** £26,000–£28,000
 - **Why:** ✅ entry-level friendly (26/30), suits skills from your current work (20/20), mentions skills you have (13/15), pay in your target range (12/15), good step towards project management (8/10), training or progression mentioned (4/5) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57697905)
+- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57697911)
 
 ### 84/100 🟢 Operations Coordinator — Right Now Group
 - **Location:** West Drayton
