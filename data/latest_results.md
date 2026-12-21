@@ -1,8 +1,8 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-20 14:25 UTC_
+_Last updated: 2026-12-21 17:51 UTC_
 
-**848 tracked** · 26 scoring 80+ · 170 scoring 70+ · 0 applied · 0 interview(s)
+**856 tracked** · 26 scoring 80+ · 172 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
 
@@ -153,6 +153,13 @@ _Last updated: 2026-12-20 14:25 UTC_
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/administrator/57464758)
 
+### 80/100 🟢 Customer Service Administrator — Nelson Dish and Glasswashing Machines Ltd
+- **Location:** W38BH
+- **Salary:** £28,000–£32,000
+- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57702729)
+
 ### 80/100 🟢 Customer Service Representative — Adecco 
 - **Location:** Sutton
 - **Salary:** £26,000–£29,000
@@ -173,13 +180,6 @@ _Last updated: 2026-12-20 14:25 UTC_
 - **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (15/15), pay in your target range (15/15), good step towards project management (8/10)
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/travel-operations-coordinator-12-month-contract/57587838)
-
-### 80/100 🟢 Customer Service Administrator — Nelson Dish and Glasswashing Machines Ltd
-- **Location:** W38BH
-- **Salary:** £28,000–£32,000
-- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57504478)
 
 ### 80/100 🟢 Administrator — Michael Page Business Support
 - **Location:** London
