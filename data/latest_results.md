@@ -1,8 +1,8 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-22 15:49 UTC_
+_Last updated: 2026-12-23 15:45 UTC_
 
-**864 tracked** · 26 scoring 80+ · 172 scoring 70+ · 0 applied · 0 interview(s)
+**881 tracked** · 26 scoring 80+ · 172 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
 
@@ -97,6 +97,13 @@ _Last updated: 2026-12-22 15:49 UTC_
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/client-review-operations-administrator/57461676)
 
+### 82/100 🟢 Office Coordinator — Venus Recruitment Ltd
+- **Location:** Fleet
+- **Salary:** £31,000–£33,000
+- **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (10/10) · ⚠️ further from your top areas (1/5)
+- **Status:** NEW
+- [Open the advert](https://www.reed.co.uk/jobs/office-coordinator/57707511)
+
 ### 82/100 🟢 Operations Coordinator — Reed
 - **Location:** KT14EQ
 - **Salary:** £30,000
@@ -159,13 +166,6 @@ _Last updated: 2026-12-22 15:49 UTC_
 - **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (15/15), good step towards project management (8/10) · ⚠️ further from your top areas (1/5)
 - **Status:** NEW
 - [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57702729)
-
-### 80/100 🟢 Customer Service Representative — Adecco 
-- **Location:** Sutton
-- **Salary:** £26,000–£29,000
-- **Why:** ✅ suits skills from your current work (20/20), mentions skills you have (13/15), pay in your target range (13/15), good step towards project management (10/10), good location (5/5)
-- **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/customer-service-representative/57694481)
 
 ### 80/100 🟢 Sales Administrator — Parkside Office Professional
 - **Location:** UB111ET
