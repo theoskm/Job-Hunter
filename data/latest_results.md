@@ -1,8 +1,8 @@
 # Job Hunter — Latest Results
 
-_Last updated: 2026-12-29 16:29 UTC_
+_Last updated: 2026-12-30 16:35 UTC_
 
-**902 tracked** · 26 scoring 80+ · 178 scoring 70+ · 0 applied · 0 interview(s)
+**904 tracked** · 26 scoring 80+ · 178 scoring 70+ · 0 applied · 0 interview(s)
 
 ## Top matches
 
@@ -123,7 +123,7 @@ _Last updated: 2026-12-29 16:29 UTC_
 - **Salary:** £27,000–£27,334
 - **Why:** ✅ entry-level friendly (21/30), suits skills from your current work (20/20), mentions skills you have (12/15), pay in your target range (11/15), good step towards project management (8/10), good location (5/5), training or progression mentioned (4/5)
 - **Status:** NEW
-- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57691609)
+- [Open the advert](https://www.reed.co.uk/jobs/customer-service-administrator/57716439)
 
 ### 81/100 🟢 Freight Operations Agent — Right Now Group
 - **Location:** TW63SF
